@@ -1,0 +1,16 @@
+# Socle pour le preprocessing, LoRA et l'evaluation sur Windows ou Linux.
+torch>=2.6
+transformers>=4.51
+datasets>=3.3
+accelerate>=1.5
+peft>=0.15
+trl>=0.17
+evaluate>=0.4
+sacrebleu>=2.5
+rouge-score>=0.1.2
+bert-score>=0.3.13
+pandas>=2.2
+scikit-learn>=1.6
+tqdm>=4.67
+ipykernel>=6.29
+jupyter>=1.1

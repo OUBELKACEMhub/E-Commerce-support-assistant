@@ -1,0 +1,4 @@
+# Installer dans un environnement Linux/WSL2 avec une version PyTorch/CUDA prise en charge.
+# Voir la matrice officielle vLLM avant d'installer afin de préserver la build CUDA de PyTorch.
+vllm>=0.8
+openai>=1.68
